@@ -1,0 +1,106 @@
+openapi: 3.1.0
+info:
+  title: Exemplo de contrato
+  version: 1.0.0
+servers:
+  - url: /api/v1
+security:
+  - sessao: []
+paths:
+  /pedidos:
+    get:
+      operationId: listarPedidos
+      summary: Lista os pedidos da pessoa autenticada
+      parameters:
+        - name: cursor
+          in: query
+          schema: { type: string, maxLength: 200 }
+        - name: limit
+          in: query
+          schema: { type: integer, minimum: 1, maximum: 100, default: 20 }
+      responses:
+        '200':
+          description: Página de pedidos
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/PaginaDePedidos' }
+        '400': { $ref: '#/components/responses/Problema' }
+        '401': { $ref: '#/components/responses/Problema' }
+  /pedidos/{id}/cancelamento:
+    post:
+      operationId: cancelarPedido
+      summary: Cancela um pedido ainda não enviado
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema: { type: string, minLength: 16, maxLength: 100 }
+      responses:
+        '200':
+          description: Pedido cancelado
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Pedido' }
+        '400': { $ref: '#/components/responses/Problema' }
+        '401': { $ref: '#/components/responses/Problema' }
+        '404': { $ref: '#/components/responses/Problema' }
+        '409': { $ref: '#/components/responses/Problema' }
+        '422': { $ref: '#/components/responses/Problema' }
+components:
+  securitySchemes:
+    sessao:
+      type: apiKey
+      in: cookie
+      name: session
+  responses:
+    Problema:
+      description: Erro no formato da RFC 9457
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problema' }
+  schemas:
+    Pedido:
+      type: object
+      required: [id, status, totalCents, currency, createdAt]
+      properties:
+        id: { type: string, format: uuid }
+        status: { type: string, enum: [aberto, enviado, cancelado] }
+        totalCents: { type: integer, minimum: 0 }
+        currency: { type: string, pattern: '^[A-Z]{3}$' }
+        createdAt: { type: string, format: date-time }
+    PaginaDePedidos:
+      type: object
+      required: [data, page]
+      properties:
+        data:
+          type: array
+          items: { $ref: '#/components/schemas/Pedido' }
+        page:
+          type: object
+          required: [nextCursor, hasMore]
+          properties:
+            nextCursor: { type: [string, 'null'] }
+            hasMore: { type: boolean }
+    Problema:
+      type: object
+      required: [type, title, status, code]
+      properties:
+        type: { type: string, format: uri-reference }
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }
+        instance: { type: string, format: uri-reference }
+        code: { type: string }
+        traceId: { type: string }
+        errors:
+          type: array
+          items:
+            type: object
+            required: [field, message]
+            properties:
+              field: { type: string }
+              message: { type: string }

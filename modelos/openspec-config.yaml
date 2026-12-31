@@ -1,0 +1,38 @@
+schema: spec-driven
+
+context: |
+  Language: Brazilian Portuguese
+  All artifacts must be written in Brazilian Portuguese.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Fontes, nesta ordem: AGENTS.md, docs/CONVENCOES.md, docs/adr/, docs/02-requisitos.md.
+  Não invente regra de negócio: registre a dúvida e pergunte.
+  Biblioteca nova só com motivo no design.md.
+
+skillsScope: project
+
+rules:
+  proposal:
+    - Dizer o que fica fora do escopo
+    - Citar os requisitos RF, RN, RNF e INV relacionados
+  specs:
+    - Um comportamento por requisito, com SHALL
+    - Incluir cenários de erro, de permissão negada e de dado vazio quando se aplicarem
+    - Toda invariante afetada tem cenário que tenta violá-la
+    - Não citar classe, tabela nem biblioteca
+  design:
+    - Registrar as alternativas consideradas
+    - Tratar segurança, concorrência, repetição e falha de integração quando se aplicarem
+    - Criar ADR para decisão cara de reverter
+  tasks:
+    - Cada tarefa cabe em uma sessão e diz como verificar
+    - O teste fica no mesmo grupo do código que ele cobre
+
+operations:
+  apply:
+    guidance:
+      - Parar e atualizar os artefatos se o código divergir da spec
+      - Relatar o comando de teste executado e o resultado
+  archive:
+    guidance:
+      - Arquivar só depois da revisão e da palavra prosseguir
