@@ -36,3 +36,7 @@ O agente faz perguntas, propõe visão, requisitos e arquitetura e espera sua ap
 ## Sigilo
 
 Esta pasta pode ser copiada, compartilhada ou publicada. Não entram código, nomes de clientes, endereços internos, credenciais nem falhas de sistemas de empresas. Entra só o princípio aprendido.
+
+## Licença
+
+[MIT](LICENSE).

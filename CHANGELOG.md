@@ -6,3 +6,4 @@ Versão maior: regra que contradiz a anterior. Menor: guia ou regra nova. Corre�
 
 - Primeira versão: processo, um guia por área, stacks, modelos, checklists e lições.
 - Comandos do OpenSpec conferidos na versão 2.5.0.
+- Licença MIT.
