@@ -1,6 +1,6 @@
 # Fundação de projetos
 
-Versão 1.1.0. Base para criar qualquer projeto, em qualquer stack. Este arquivo é o índice: leia-o inteiro e abra só os guias que a tarefa exige.
+Versão 1.2.0. Base para criar qualquer projeto, em qualquer stack. Este arquivo é o índice: leia-o inteiro e abra só os guias que a tarefa exige.
 
 ## Como usar
 
@@ -48,7 +48,7 @@ Um arquivo detalhado por área. Abra o que a tarefa toca, não todos.
 | [System design](guias/system-design.md) | estimar volume, usar cache, fila ou busca, crescer, tolerar falhas |
 | [Arquitetura de software](guias/arquitetura.md) | organizar módulos e camadas, decidir dependências |
 | [Microsserviços e comunicação](guias/microsservicos.md) | pensar em separar serviços ou trocar mensagens |
-| [Stacks](stacks/README.md) | escolher tecnologia: [TypeScript](stacks/typescript.md), [React](stacks/react.md), [Angular](stacks/angular.md), [Java](stacks/java.md), [Python](stacks/python.md) |
+| [Stacks](stacks/README.md) | escolher tecnologia: [TypeScript](stacks/typescript.md), [React](stacks/react.md), [Angular](stacks/angular.md), [Vue](stacks/vue.md), [Java](stacks/java.md), [Python](stacks/python.md) |
 | **Construir** | |
 | [Engenharia de software](guias/engenharia.md) | escrever, refatorar ou aceitar código de IA |
 | [Design patterns](guias/design-patterns.md) | um problema de estrutura se repete |

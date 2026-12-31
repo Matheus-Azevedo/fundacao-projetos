@@ -17,12 +17,18 @@ No máximo **uma** tecnologia nova por projeto, exceto em projeto de estudo.
 | Projeto | Sugestão |
 | --- | --- |
 | Site de conteúdo | gerador estático, sem servidor |
-| Aplicação web com login e regras | [TypeScript](typescript.md): NestJS, PostgreSQL e [React](react.md) ou [Angular](angular.md) |
+| Aplicação web com login e regras | [TypeScript](typescript.md): NestJS, PostgreSQL e [React](react.md), [Angular](angular.md) ou [Vue](vue.md) |
 | Sistema corporativo de vida longa | [Java](java.md) com Spring Boot e PostgreSQL, ou NestJS |
 | Automação, dados, ferramenta local | [Python](python.md) |
 | Aplicativo de celular | PWA se bastar; nativo quando precisar do aparelho |
 | Ferramenta de uma pessoa | processo local e SQLite |
 
-**React ou Angular:** Angular quando estrutura única e padrão pronto importam mais. React quando ecossistema e flexibilidade importam mais. Na dúvida, o que a pessoa já domina.
+**Qual framework de tela?** Na dúvida, o que a pessoa já domina.
+
+| Escolha | Quando pesa mais |
+| --- | --- |
+| **React** | variedade de bibliotecas, componentes prontos e profissionais |
+| **Angular** | estrutura única, tudo de uma fonte só, equipe grande |
+| **Vue** | começar rápido, código próximo do HTML, peças oficiais que combinam |
 
 Antes de fixar versões, confira na internet a versão estável, o fim do suporte e os avisos de segurança. Não confie na memória nem nestes arquivos.

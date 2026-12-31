@@ -2,6 +2,11 @@
 
 Versão maior: regra que contradiz a anterior. Menor: guia ou regra nova. Correção: ajuste de texto.
 
+## 1.2.0 — 2026-12-31
+
+- Stack Vue, com Nuxt e orientação para projeto existente.
+- Comparação entre React, Angular e Vue.
+
 ## 1.1.0 — 2026-12-31
 
 - Descoberta visual: perguntas à pessoa e direções para escolher antes da primeira tela.

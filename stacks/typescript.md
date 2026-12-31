@@ -19,7 +19,7 @@
 
 ## Tela
 
-Regras em [frontend](../guias/frontend.md). Escolhas em [React](react.md) ou [Angular](angular.md).
+Regras em [frontend](../guias/frontend.md). Escolhas em [React](react.md), [Angular](angular.md) ou [Vue](vue.md).
 
 ## Testes
 

@@ -1,6 +1,6 @@
 # Convenções
 
-**Fundação:** 1.1.0
+**Fundação:** 1.2.0
 **Atualizado:** AAAA-MM-DD
 
 Decisões em vigor. Mudou? Substitua o texto e, se for decisão cara de reverter, crie um ADR.
