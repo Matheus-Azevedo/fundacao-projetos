@@ -1,6 +1,6 @@
 # Fundação de projetos
 
-Versão 1.0.0. Base para criar qualquer projeto, em qualquer stack. Este arquivo é o índice: leia-o inteiro e abra só os guias que a tarefa exige.
+Versão 1.1.0. Base para criar qualquer projeto, em qualquer stack. Este arquivo é o índice: leia-o inteiro e abra só os guias que a tarefa exige.
 
 ## Como usar
 
@@ -23,12 +23,14 @@ Precedência: pedido da pessoa → ADR do projeto → convenções do projeto �
 8. **Relate o que aconteceu.** Teste que falhou ou não rodou é dito com todas as letras.
 9. **Ação externa ou irreversível só com pedido:** push, merge, deploy, apagar dado, enviar mensagem.
 10. **Uma regra mora em um lugar só.** Os outros arquivos apontam para ela.
+11. **A aparência é da pessoa.** Não defina cor, fonte ou estilo sem a [descoberta visual](processo/06-descoberta-visual.md).
 
 ## Processo
 
 | Momento | Arquivo |
 | --- | --- |
 | Projeto novo | [da ideia ao projeto](processo/01-ideia-a-projeto.md) e [checklist de início](checklists/inicio.md) |
+| Antes da primeira tela | [descoberta visual](processo/06-descoberta-visual.md) |
 | Funcionalidade ou mudança de comportamento | [OpenSpec](processo/02-openspec.md) |
 | Commit, branch, PR | [commits e branches](processo/03-commits-e-branches.md) |
 | Revisar código | [revisão](processo/04-revisao.md) |
@@ -46,7 +48,7 @@ Um arquivo detalhado por área. Abra o que a tarefa toca, não todos.
 | [System design](guias/system-design.md) | estimar volume, usar cache, fila ou busca, crescer, tolerar falhas |
 | [Arquitetura de software](guias/arquitetura.md) | organizar módulos e camadas, decidir dependências |
 | [Microsserviços e comunicação](guias/microsservicos.md) | pensar em separar serviços ou trocar mensagens |
-| [Stacks](stacks/README.md) | escolher tecnologia: [TypeScript](stacks/typescript.md), [Java](stacks/java.md), [Python](stacks/python.md) |
+| [Stacks](stacks/README.md) | escolher tecnologia: [TypeScript](stacks/typescript.md), [React](stacks/react.md), [Angular](stacks/angular.md), [Java](stacks/java.md), [Python](stacks/python.md) |
 | **Construir** | |
 | [Engenharia de software](guias/engenharia.md) | escrever, refatorar ou aceitar código de IA |
 | [Design patterns](guias/design-patterns.md) | um problema de estrutura se repete |
@@ -54,8 +56,11 @@ Um arquivo detalhado por área. Abra o que a tarefa toca, não todos.
 | [Concorrência e idempotência](guias/concorrencia.md) | há estoque, saldo, vaga, pagamento, webhook ou fila |
 | [API](guias/api.md) | criar ou mudar um contrato HTTP |
 | [Redes e resiliência](guias/redes-e-resiliencia.md) | chamar qualquer serviço externo |
-| [Interface e acessibilidade](guias/interface-e-acessibilidade.md) | criar ou mudar tela |
 | [IA](guias/ia.md) | o produto chama modelo, ou ao escrever instruções para agentes |
+| **Frontend** | |
+| [Engenharia de frontend](guias/frontend.md) | montar rotas, componentes, estado, formulários, desempenho |
+| [Design visual](guias/design-visual.md) | aplicar cor, tipografia, espaço, movimento, tema escuro |
+| [Interface e acessibilidade](guias/interface-e-acessibilidade.md) | criar ou mudar tela |
 | **Dados** | |
 | [Escolher o armazenamento](guias/escolha-de-armazenamento.md) | decidir entre tabelas, documentos ou banco especializado |
 | [Banco de dados](guias/banco-de-dados.md) | modelar, consultar, indexar, migrar |

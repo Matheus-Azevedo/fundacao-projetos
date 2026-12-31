@@ -1,5 +1,7 @@
 # Interface e acessibilidade
 
+Como a tela se comporta e quem consegue usá-la. Aparência em [design visual](design-visual.md). Construção em [frontend](frontend.md).
+
 ## Estados
 
 Toda tela que busca ou envia dados trata:
@@ -45,27 +47,11 @@ Referência: WCAG 2.2, nível AA.
 
 Teste automático encontra só parte dos problemas. Navegue por teclado e com leitor de tela.
 
-## Desempenho
-
-Metas em 75% das visitas: conteúdo principal (LCP) em até 2,5 s, resposta à interação (INP) em até 200 ms, mudança de layout (CLS) até 0,1.
-
-- Imagem no tamanho certo, em formato moderno, com dimensões declaradas.
-- Carregue só o código da tela atual.
-- Lista longa: paginação ou virtualização.
-- Meça em celular comum e rede lenta.
-
 ## Consistência
 
-- Cores, espaços e tipografia vêm de variáveis em um só lugar.
 - Reaproveite o componente existente antes de criar outro.
 - Um sistema de avisos, um de diálogo, um de formulário.
 - Datas, números e moeda no formato do Brasil, com o fuso da pessoa.
-
-## Estado da tela
-
-- Dado do servidor fica no cache da biblioteca de busca, sem cópia em estado global.
-- Filtro, página, aba e busca ficam na URL.
-- O que pode ser calculado não é guardado.
 
 ## Verificar
 
@@ -73,4 +59,3 @@ Metas em 75% das visitas: conteúdo principal (LCP) em até 2,5 s, resposta à i
 - [ ] Fluxo principal completo só com teclado
 - [ ] Verificador automático de acessibilidade sem erro
 - [ ] Testado em 320 px e em tela grande
-- [ ] Console sem erros

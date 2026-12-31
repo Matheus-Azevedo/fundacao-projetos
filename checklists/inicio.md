@@ -10,6 +10,7 @@
 - [ ] Dados pessoais, finalidade e prazo estão listados
 - [ ] Ameaças avaliadas, em proporção ao risco
 - [ ] Stack registrada em ADR, com versão e suporte conferidos
+- [ ] Se houver tela: direção visual escolhida pela pessoa e registrada
 - [ ] Volume e custo mensal estimados, hoje e com 10 vezes mais
 
 ## Repositório

@@ -8,6 +8,7 @@
 - [ ] Suíte completa executada; comando e resultado relatados
 - [ ] Formatação, lint, tipos e build passam
 - [ ] Mudança vista funcionando no sistema real, não só nos testes
+- [ ] Tela segue a direção visual aprovada, sem valor fora das variáveis
 - [ ] Tela: carregando, vazio, erro, sucesso, sem permissão, teclado e tamanho pequeno
 - [ ] [Segurança](seguranca.md) conferida no que a mudança toca
 - [ ] Migration testada do zero e com caminho de volta

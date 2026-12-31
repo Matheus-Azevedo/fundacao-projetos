@@ -1,6 +1,6 @@
 # Da ideia ao projeto
 
-Cinco etapas. Cada uma termina com a aprovação da pessoa.
+Seis etapas. Cada uma termina com a aprovação da pessoa.
 
 ## 1. Entender
 
@@ -34,7 +34,11 @@ Separe o que o sistema faz, quão bem faz e o que nunca pode ser falso: [requisi
 
 Apresente uma recomendação e a principal alternativa, com o motivo.
 
-## 4. Montar a fundação do repositório
+## 4. Descobrir a aparência
+
+Se houver tela, siga a [descoberta visual](06-descoberta-visual.md): perguntas, direções e escolha da pessoa. Sem tela, pule.
+
+## 5. Montar a fundação do repositório
 
 A primeira change se chama `fundacao` e não tem regra de negócio:
 
@@ -48,7 +52,7 @@ A primeira change se chama `fundacao` e não tem regra de negócio:
 
 Termina quando um clone limpo instala, testa e sobe seguindo só o README.
 
-## 5. Construir em fatias
+## 6. Construir em fatias
 
 Cada change entrega um comportamento que a pessoa consegue ver, da tela ao banco. Comece pela fatia de maior risco, não pela mais fácil. Siga o [OpenSpec](02-openspec.md).
 
@@ -64,6 +68,7 @@ docs/
   03-arquitetura.md
   CONVENCOES.md
   PENDENCIAS.md
+  design/            direção visual aprovada
   adr/
 openspec/
   config.yaml

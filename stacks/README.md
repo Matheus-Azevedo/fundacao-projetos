@@ -17,7 +17,7 @@ No máximo **uma** tecnologia nova por projeto, exceto em projeto de estudo.
 | Projeto | Sugestão |
 | --- | --- |
 | Site de conteúdo | gerador estático, sem servidor |
-| Aplicação web com login e regras | [TypeScript](typescript.md): NestJS, PostgreSQL e React ou Angular |
+| Aplicação web com login e regras | [TypeScript](typescript.md): NestJS, PostgreSQL e [React](react.md) ou [Angular](angular.md) |
 | Sistema corporativo de vida longa | [Java](java.md) com Spring Boot e PostgreSQL, ou NestJS |
 | Automação, dados, ferramenta local | [Python](python.md) |
 | Aplicativo de celular | PWA se bastar; nativo quando precisar do aparelho |

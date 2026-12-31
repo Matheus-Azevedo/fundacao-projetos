@@ -19,12 +19,8 @@
 
 ## Tela
 
-- Dado do servidor em biblioteca própria para isso (TanStack Query, no React). Estado global só para o que é global.
-- Pastas por funcionalidade. Componente não chama HTTP direto.
-- Tipos da API gerados do OpenAPI.
-- Filtro, página e aba ficam na URL.
-- Código do servidor não pode ser importado pela tela. O lint impede.
+Regras em [frontend](../guias/frontend.md). Escolhas em [React](react.md) ou [Angular](angular.md).
 
 ## Testes
 
-Vitest ou Jest, conforme o framework. Testing Library para componentes, Playwright para ponta a ponta, banco real em contêiner na integração.
+Vitest ou Jest, conforme o framework. Banco real em contêiner na integração.

@@ -23,6 +23,7 @@ Decisões em `docs/CONVENCOES.md` e `docs/adr/`. Este arquivo não as repete.
 ## Regras deste projeto
 
 - <Só o que um agente erraria sem ler.>
+- Tela segue `docs/design/DIRECAO.md`. O que ela não responder, pergunte.
 - Não invente: sem evidência, `TBD` ou pergunta.
 - Mudança de comportamento vem com teste.
 - Push, merge, deploy e ação em produção só com pedido.
